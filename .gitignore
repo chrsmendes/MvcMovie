@@ -546,3 +546,6 @@ obj/
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/csharp,dotnetcore,aspnetcore,visualstudiocode
+*.db-shm
+*.db-wal
+MvcMovieContext-bcf93755-f4e6-406d-a45f-083d643e77c4.db
