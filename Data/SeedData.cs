@@ -51,6 +51,30 @@ public static class SeedData
                     Genre = "Western",
                     Rating = "PG",
                     Price = 3.99M
+                },
+                new Movie
+                {
+                    Title = "Yes Man",
+                    ReleaseDate = DateTime.Parse("2008-12-19"),
+                    Genre = "Comedy",
+                    Rating = "PG-13",
+                    Price = 10.99M
+                },
+                new Movie
+                {
+                    Title = "Harry Potter and the Sorcerer's Stone",
+                    ReleaseDate = DateTime.Parse("2001-11-16"),
+                    Genre = "Fantasy",
+                    Rating = "PG",
+                    Price = 12.99M
+                },
+                new Movie
+                {
+                    Title = "The Curious Case of Benjamin Button",
+                    ReleaseDate = DateTime.Parse("2008-12-25"),
+                    Genre = "Fantasy",
+                    Rating = "PG-13",
+                    Price = 14.99M
                 }
             );
             context.SaveChanges();
